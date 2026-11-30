@@ -1,0 +1,76 @@
+#pragma once
+typedef int PmCol;
+#define PM_RGBA(b,g,r,a)((PmCol)(int)(((((a) & 0xff) << 24) | (((b) & 0xff) << 16) | (((g) & 0xff) << 8) | ((r) & 0xff))))
+#define PM_ARGB(a,r,g,b)(PM_RGBA(r,g,b,a))
+#define PM_XRGB(r,g,b)(PM_RGBA(r,g,b,255))
+#define PM_RGB(a,r,g,b)(PM_RGBA(r,g,b,255))
+
+
+#define PM_RED (PM_XRGB(255, 0, 0))
+#define PM_GREEN (PM_XRGB(58, 208, 45))
+#define PM_BLUE (PM_XRGB(0, 0, 255))
+#define PM_GOLD (PM_XRGB(255, 255, 0))
+#define PM_YELLOW (PM_XRGB(255, 212, 115))
+#define PM_PURPLE (PM_XRGB(182, 73, 220))
+#define PM_WHITE (PM_XRGB(255, 255, 255))
+#define PM_BLACK (PM_XRGB(0, 0, 0))
+#define PM_PINK (PM_XRGB(255,151,255))
+#define PM_MID_YELLOW (PM_XRGB(255, 255, 146))
+#define PM_ORANGE (PM_XRGB(255, 128, 32))
+
+#define PM_DARK_RED (PM_XRGB(139, 0, 0))
+#define PM_WINE_RED (PM_XRGB(178, 34, 34))
+#define PM_ROSE_RED (PM_XRGB(255, 36, 73))
+#define PM_LIGHT_RED (PM_XRGB(255, 102, 102))
+#define PM_TOMATO_RED (PM_XRGB(255, 99, 71))
+
+#define PM_DARK_ORANGE (PM_XRGB(255, 69, 0))
+#define PM_CORAL (PM_XRGB(255, 127, 80))
+#define PM_PEACH (PM_XRGB(255, 187, 120))
+
+#define PM_LEMON_YELLOW (PM_XRGB(255, 255, 0))
+#define PM_KHAKI_YELLOW (PM_XRGB(218, 165, 32))
+#define PM_LIGHT_YELLOW (PM_XRGB(255, 255, 204))
+#define PM_IVORY (PM_XRGB(255, 255, 240))
+
+#define PM_DARK_GREEN (PM_XRGB(0, 100, 0))
+#define PM_LIGHT_GREEN (PM_XRGB(144, 238, 144))
+#define PM_GRASS_GREEN (PM_XRGB(76, 187, 23))
+#define PM_MINT_GREEN (PM_XRGB(152, 251, 152))
+#define PM_OLIVE_GREEN (PM_XRGB(107, 142, 35))
+#define PM_CYAN_GREEN (PM_XRGB(0, 255, 127))
+
+#define PM_DARK_BLUE (PM_XRGB(0, 0, 139))
+#define PM_SKY_BLUE (PM_XRGB(135, 206, 235))
+#define PM_LIGHT_BLUE (PM_XRGB(173, 216, 230))
+#define PM_SEA_BLUE (PM_XRGB(0, 105, 148))
+#define PM_LAKE_BLUE (PM_XRGB(0, 191, 255))
+#define PM_ROYAL_BLUE (PM_XRGB(65, 105, 225))
+
+#define PM_DARK_PURPLE (PM_XRGB(128, 0, 128))
+#define PM_LAVENDER (PM_XRGB(230, 230, 250))
+#define PM_VIOLET (PM_XRGB(138, 43, 226))
+#define PM_LIGHT_PURPLE (PM_XRGB(218, 112, 214))
+
+#define PM_LIGHT_PINK (PM_XRGB(255, 192, 203))
+#define PM_PEACH_PINK (PM_XRGB(255, 153, 153))
+#define PM_DUSK_PINK (PM_XRGB(204, 153, 153))
+#define PM_ROSE_PINK (PM_XRGB(255, 0, 255))
+
+#define PM_LIGHT_GRAY (PM_XRGB(211, 211, 211))
+#define PM_MID_GRAY (PM_XRGB(128, 128, 128))
+#define PM_DARK_GRAY (PM_XRGB(64, 64, 64))
+#define PM_SILVER (PM_XRGB(192, 192, 192))
+#define PM_CHARCOAL (PM_XRGB(54, 69, 79))
+
+#define PM_BROWN (PM_XRGB(139, 69, 19))
+#define PM_COFFEE (PM_XRGB(101, 67, 33))
+#define PM_LIGHT_BROWN (PM_XRGB(210, 180, 140))
+#define PM_KHAKI (PM_XRGB(240, 230, 140))
+
+#define PM_CYAN (PM_XRGB(0, 255, 255))
+#define PM_INDIGO (PM_XRGB(75, 0, 130))
+#define PM_BEIGE (PM_XRGB(245, 245, 220))
+#define PM_CREAM (PM_XRGB(255, 253, 208))
+#define PM_TEAL (PM_XRGB(0, 128, 128))
+#define PM_MAGENTA (PM_XRGB(255, 0, 255))

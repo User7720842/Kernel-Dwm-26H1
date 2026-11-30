@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="drvMain.cpp" />
+    <ClCompile Include="PDB Analyze\GloableInitialize.cpp" />
+    <ClCompile Include="Common\Common.cpp" />
+    <ClCompile Include="Utils\Utils.cpp" />
+    <ClCompile Include="RW\hde\hde64.cpp" />
+    <ClCompile Include="AsmCode\AsmCode.cpp" />
+    <ClCompile Include="Dispatch\Dispatch.cpp" />
+    <ClCompile Include="R3Mem\R3Mem.cpp" />
+    <ClCompile Include="PTE\r0Memory.cpp" />
+    <ClCompile Include="PTE\r3Memory.cpp" />
+    <ClCompile Include="DWM\Draw\KCall.cpp" />
+    <ClCompile Include="DWM\Draw\InjectDwm.cpp" />
+    <ClCompile Include="DWM\Draw\kdxrender.cpp" />
+    <ClCompile Include="DWM\Draw\AsyncRenderTask.cpp" />
+    <ClCompile Include="DWM\Draw\Draw.cpp" />
+    <ClCompile Include="DWM\khook\khook3.cpp" />
+    <ClCompile Include="DWM\khook\khook3_init.cpp" />
+    <ClCompile Include="DWM\Draw\LegacyRender.cpp" />
+    <ClCompile Include="DWM\Draw\myvector.cpp" />
+    <ClCompile Include="DWM\Draw\PeMapper.cpp" />
+    <ClCompile Include="Crypt\RSA.cpp" />
+    <ClCompile Include="RW\RW.cpp" />
+    <ClCompile Include="VAD\VAD.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="PDB Analyze\oxygenPdb.h" />
+    <ClInclude Include="PDB Analyze\GloableInitialize.h" />
+    <ClInclude Include="Crypt\Crypter.hpp" />
+    <ClInclude Include="Common\Common.h" />
+    <ClInclude Include="Common\commStruct.h" />
+    <ClInclude Include="Utils\Utils.h" />
+    <ClInclude Include="RW\hde\hde64.h" />
+    <ClInclude Include="RW\hde\headers.hpp" />
+    <ClInclude Include="RW\hde\pstdint.h" />
+    <ClInclude Include="RW\hde\table64.h" />
+    <ClInclude Include="AsmCode\AsmCode.h" />
+    <ClInclude Include="Dispatch\Dispatch.h" />
+    <ClInclude Include="R3Mem\R3Mem.h" />
+    <ClInclude Include="PTE\r0Memory.h" />
+    <ClInclude Include="PTE\r3Memory.h" />
+    <ClInclude Include="Shellcode\payload.hpp" />
+    <ClInclude Include="DWM\Draw\KCall.h" />
+    <ClInclude Include="AsmCode\KernelAsm.h" />
+    <ClInclude Include="DWM\Draw\InjectDwm.h" />
+    <ClInclude Include="DWM\Draw\kdxrender.h" />
+    <ClInclude Include="DWM\Draw\AsyncRenderTask.h" />
+    <ClInclude Include="DWM\Draw\pmcol.h" />
+    <ClInclude Include="DWM\Draw\font.h" />
+    <ClInclude Include="DWM\Draw\fontdata.h" />
+    <ClInclude Include="DWM\Draw\Draw.h" />
+    <ClInclude Include="DWM\khook\khook3.h" />
+    <ClInclude Include="DWM\Draw\dx11.h" />
+    <ClInclude Include="DWM\Draw\Math.h" />
+    <ClInclude Include="DWM\Draw\LegacyRender.h" />
+    <ClInclude Include="DWM\Draw\myvector.h" />
+    <ClInclude Include="DWM\Draw\dwm_dlldata1.h" />
+    <ClInclude Include="DWM\Draw\PeMapper.h" />
+    <ClInclude Include="Crypt\RSA.h" />
+    <ClInclude Include="DWM\Draw\dwm_dlldata.h" />
+    <ClInclude Include="RW\RW.h" />
+    <ClInclude Include="VAD\VAD.h" />
+    <ClInclude Include="VAD\NativeStructs10.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <MASM Include="AsmCode\KernelAsm.masm" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="oxygenpdb.lib" />
+  </ItemGroup>
+</Project>
